@@ -1,0 +1,387 @@
+True Wireless Charging using 
+Magnetic Resonance Coupling
+Team Members
+Anveshan Timsina (THA078BEI005)
+Sandesh Dhital (THA078BEI034)
+Saroj Nagarkoti (THA078BEI039)
+Utsab Dahal (THA078BEI046)
+Supervised By
+Er. Kobid Karkee
+Department of Electronics and Computer Engineering
+Institute of Engineering, Thapathali Campus
+March 2025
+
+Presentation Outline
+• Motivation
+• Project Objectives
+• Project Scope
+• Project Applications
+• Methodology
+2
+• Results
+• Result Analysis
+• Future Enhancements
+• Conclusion
+• References
+3/12/25
+
+Motivation
+• Simplification of charging process using the convenience of 
+WPT
+• Making charging contactless, reducing the hassle of 
+charging
+• A dream of a future where “charging” is obsolete
+33/12/25
+
+Objectives
+• To develop a truly wireless charging system that eliminates 
+interconnecting cords, enabling seamless charging through the 
+air
+43/12/25
+
+Scope and Limitation
+• Scope
+• A wireless charging system to deliver up to 0.5W within 30 cm
+• Develop a proof of concept for MRC-WPT
+• Limitations
+• Limited range and low power output
+• Compatibility and interference issues
+53/12/25
+
+Applications
+ Charging and Powering Small Devices
+ A Proof of Concept with Commercialization Potential
+ Entertainment and Display 
+63/12/25
+
+Methodology - [1]
+(Wireless Power Transfer)
+7
+3/12/25
+Figure: Wireless Power Transfer Concept
+
+Methodology - [2]
+(Wireless Power Transfer Contd…)
+8
+• Power Electronics
+Includes energy processing, conversion, and delivery using inverters, 
+oscillators, and amplifiers
+• Coil Design
+Includes energy transfer effectiveness, influencing efficiency, range, 
+and stability through proper tuning and positioning 
+3/12/25
+
+Methodology - [3]
+(Magnetic Resonance Coupling)
+93/12/25
+Figure: Magnetic Resonance Coupling Principle
+
+Methodology - [4]
+(MRC Contd..)
+• Both transmitting and receiving coils are designed as LC 
+resonant circuits
+• Resonating transmitter and receiver ends couple magnetically
+• Energy transfer happens through resonant magnetic field 
+created by alternating current in the transmitter coil.
+• Both the transmitter and receiver are made to oscillate at 
+resonant frequency fr =
+1
+2π LC
+• The receiver coil captures this magnetic energy and converts 
+into electrical energy.
+3/12/25 10
+
+113/12/25
+Methodology - [5]
+(System Block Diagram)Figure: System Block Diagram
+
+Methodology - [6]
+(System Flowchart)
+123/12/25
+Time Varying Magnetic Field
+Figure: System Flowchart
+
+133/12/25
+Methodology – [7]
+(Transmitter Circuit)
+Figure: Power Amplifier Circuit
+
+Methodology – [8]
+(Power Amplifier Working)
+143/12/25
+• Complementary NPN (TIP41) and PNP (TIP42) are used.
+• Biasing resistors (R1, R2, R3, R4) set operating points 
+properly.
+• Push-pull operation reconstructs full waveform.
+
+153/12/25
+Methodology – [9]
+(Receiver Circuit)
+Figure: Receiver Circuit Diagram
+
+Methodology – [10]
+(Receiver Circuit)
+163/12/25
+• Battery Charging & Cutoff
+The circuit charges the battery and automatically disconnects it 
+using a relay when fully charged to prevent overcharging.
+• Voltage Regulation & Control
+The AC input is rectified, filtered, and regulated, while a 
+potentiometer sets the cutoff voltage, controlling a transistor that 
+drives the relay.
+• Protection & Indication
+LEDs indicate charging status, while diodes prevent reverse 
+current flow and protect against voltage spikes from the relay coil.
+
+Methodology - [11]
+(Hardware Requirement)
+Transmitter
+• Signal Generator
+• Class B Amplifier 
+• Copper Wire
+• Transistors (BC547, TIP41, TIP42)
+• Diodes (1N4007)
+• Miscellaneous (R, L, C, jumpers)
+Receiver
+• Relay Switch
+• Voltage Regulator (LM7805)
+• Rectifier
+• Rechargeable battery and LEDs  
+• Potentiometer
+• Copper Wire
+• Miscellaneous (Q, R, L, C, D, jumpers)
+173/12/25
+
+Methodology - [12]
+(Software Requirement)
+• Proteus, LTspice
+• Ansys Maxwell
+• Eraser.io and ExcaliDraw
+• EasyEDA
+• PCB Wizard
+183/12/25
+
+Result - [1]
+(Coil Simulation in 3D)
+193/12/25
+Figure: 3D Coil Simulation
+
+Result - [2]
+(Full Miniature Circuit Simulation)
+203/12/25
+Figure: Miniature Circuit Simulation
+
+Result - [3]
+(Amplifier Implementation)
+213/12/25
+Figure: Amplifier Implementation
+
+Result - [4]
+(Transmitter and Receiver Coils)
+223/12/25
+Figure: Transmitter & Receiver Coils
+
+Result - [5]
+(Receiver Circuit)
+233/12/25
+Figure: Receiver Circuit Implementation 
+
+Result Analysis  – [1]
+(Frequency Analysis of Miniature Circuit)
+243/12/25
+Figure: Frequency Response Analysis
+
+Result Analysis  – [2]
+(Variation due to change in Coil Separation)
+253/12/25
+Figure: Coupling Coefficient and Inductance vs. Coil Separation
+
+Result Analysis  – [3]
+(Variation of Output with Coil Separation)
+263/12/25
+516.42
+570.78
+240.75
+138.3
+78.8
+19.680
+100
+200
+300
+400
+500
+600
+0 5 10 15 20 25 30 35
+Power (mW)
+Distance (cm)
+17.2
+19.01
+8.02
+4.61
+2.62
+0.660
+2
+4
+6
+8
+10
+12
+14
+16
+18
+20
+0 5 10 15 20 25 30 35
+Efficiency (%)
+Distance (cm)
+Figure: Power and Efficiency Output vs. Coil Separation
+
+Result Analysis  – [4]
+(Variation in AC Voltage with Distance )
+273/12/25
+11.3
+14.9
+18.9
+14.1
+6.5
+4.1
+2 1.39 1.06 0.8
+17.6 17.5
+20.7
+14.6
+9.13
+5.4
+4.03 1.9 1.88
+1.73
+0
+5
+10
+15
+20
+25
+0 10 20 30 40 50 60
+Voltage (V)
+Distance (cm)
+Voltage at theoretical resonance Voltage at practical resonance
+Figure: AC Voltage vs. Distance
+
+Result Analysis  – [5]
+(Voltage at Different Distances and Frequencies)
+283/12/25
+Figure: Combined Effect of Frequency and Distance
+
+Result Analysis  – [6]
+(Variation in Received Voltage with Coil Orientation)
+293/12/25
+3.9
+6.99
+9.01
+9.41 9.13
+7.51
+4.45
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+-60 -30 -15 0 15 30 60
+Voltage (V)
+Angle between transmitter and receiver coils (deg)
+Figure: Coil Orientation vs. Voltage
+
+Result Analysis  – [7]
+(MRC vs Inductive Coupling)
+303/12/25
+17.6
+17.5
+20.7
+14.6
+9.13
+5.4
+1.8 1.24 0.76 0.48 0.33 0.22
+0
+5
+10
+15
+20
+25
+5 10 15 20 25 30
+Voltage (V)
+Distance (cm)
+MRC Voltage Inductive Volatge
+Figure: MRC vs. Inductive Coupling
+
+Future Enhancements
+• Integration of a High Frequency Oscillator
+• Decrement in the Size of the Receiving Coil
+• Improvement in the Range and Efficiency of Power Transfer
+3/12/25 31
+
+Conclusion
+• Objective mostly achieved
+• Proof of Concept and Future Potential
+• Learning and Impact
+3/12/25 32
+
+Appendix  – I
+Gantt Chart
+3/12/25 33
+Mar
+W3 W4 W1 W2 W3 W4 W1 W2 W3 W4 W1 W2 W3 W4 W1
+Research
+Implementation
+Real World Testing
+Documentation
+Final Submission
+Process
+Nov Dec Jan Feb
+
+Appendix  – II
+Budget Analysis
+3/12/25 34
+Resource Rate (Rs.) Quantity Total Price (Rs.)
+Laminated Copper Wire 1700 1700
+Breadboard 150 2 300
+Matrix Board 160 4 640
+5V Relay 55 1 55
+Connecting Leads 100 5 500
+Voltage Regulator (LM7805) 35 3 105
+PCB Board 450 450
+Miscellaneous (Resistors, Capacitors, 
+Inductors, Diodes)
+1000 1000
+Rechargeable Li-ion Battery 150 1 150
+LED 15 4 60
+Transistors (BC547, BC557, TIP41C, TIP42C) 500 500
+Heat sinks 40 5 200
+Grand Total 5660
+
+References
+[1] X. Lu, P. Wang, D. Niyato, D. I. Kim, and Z. Han, “Wireless charging 
+technologies: Fundamentals, standards, and network applications,” IEEE 
+Communications Surveys & Tutorials, vol. 18, no. 2, pp. 1413–1452, Nov. 
+2015, doi: https://doi.org/10.1109/comst.2015.2499783.
+[2] A. Kurs, A. Karalis, R. Moffatt, J. D. Joannopoulos, P . Fisher, and M. 
+Soljacic, “Wireless power transfer via strongly coupled magnetic 
+resonances,” Science, vol. 317, no. 5834, pp. 83–86, Jul. 2007, doi: S. 
+Singh, “A research paper on wireless charging,” JETIR, vol. 6, no. 5, pp. 50–
+55, May 2019
+353/12/25
+
+References (Contd…)
+[3] F. Lu, H. Zhang, and C. Mi, “A review on the recent development of 
+capacitive wireless power transfer technology,” Energies, vol. 10, no. 11, p. 
+1752, Nov. 2017, doi: https://doi.org/10.3390/en10111752.
+[4] D.Wang et al., “Modern Advances in Magnetic Materials of Wireless 
+Power Transfer Systems: A Review and New Perspectives,”Nanomaterials, 
+vol. 12, no. 20, p. 3662, Jan. 2022, doi: 
+https://doi.org/10.3390/nano12203662
+363/12/25
+
+THANK YOU!!!
+373/12/25

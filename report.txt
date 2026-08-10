@@ -1,0 +1,1882 @@
+ 
+ 
+ 
+ 
+ 
+TRIBHUVAN UNIVERSITY 
+INSTITUTE OF ENGINEERING 
+THAPATHALI CAMPUS 
+ 
+A Project Report 
+On 
+True Wireless Charging using Magnetic Resonance Coupling 
+ 
+Submitted By: 
+Anveshan Timsina (25755) 
+Sandesh Dhital       (25781) 
+Saroj Nagarkoti      (25785) 
+Utsab Dahal            (25792) 
+ 
+ 
+ 
+Submitted To: 
+Department of Electronics and Computer Engineering 
+Thapathali Campus 
+Kathmandu, Nepal 
+ 
+May, 2025
+
+
+ 
+ 
+ 
+ 
+TRIBHUVAN UNIVERSITY 
+INSTITUTE OF ENGINEERING 
+THAPATHALI CAMPUS 
+ 
+A Project Report 
+On 
+True Wireless Charging using Magnetic Resonance Coupling 
+ 
+Submitted By: 
+Anveshan Timsina (25755) 
+Sandesh Dhital       (25781) 
+Saroj Nagarkoti      (25785) 
+Utsab Dahal            (25792) 
+ 
+Submitted To: 
+Department of Electronics and Computer Engineering 
+Thapathali Campus 
+Kathmandu, Nepal 
+ 
+In partial fulfillment for the award of the Bachelor’s Degree in Electronics and 
+Communication Engineering.  
+ 
+Under the supervision of 
+Er. Kobid Karkee 
+ 
+May, 2025  
+
+
+i 
+ 
+DECLARATION 
+We hereby declare that the report of the project entitled “True Wireless Charging 
+Using Magnetic Resonance Coupling” which is being submitted to the Department 
+of Electronics and Computer Engineering, IOE, Thapathali Campus, in the partial 
+fulfillment of the requirements for the award of the Degree of Bachelor of Engineering 
+in Electronics and Communication Engineering , is a bonafide report of the work 
+carried out by us. The materials contained in this report have not been submitted to any 
+University or Institution for the award of any degree and we are the only author of this 
+complete work and no sources other than the listed here have been used in this work. 
+Anveshan Timsina    (Class Roll No.: 078/BEI/005)     _________________________ 
+Sandesh Dhital         (Class Roll No.: 078/BEI/034)      _________________________ 
+Saroj Nagarkoti        (Class Roll No.: 078/BEI/039)      _________________________ 
+Utsab Dahal              (Class Roll No.: 078/BEI/046)     _________________________ 
+Date: May, 2025  
+
+ii 
+ 
+CERTIFICATE OF APPROVAL 
+The undersigned certify that they have read and recommended to the Department of 
+Electronics and Computer Engineering, IOE, Thapathali Campus, a minor project 
+work entitled “ True Wireless Charging Using Magnetic Resonance Coupling ” 
+submitted by Anveshan Timsina, Sandesh Dhital, Saroj Nagarkoti and Utsab Dahal 
+in partial fulfillment for the award of Bachelor’s Degree in Electronics and 
+Communication Engineering. The project was carried out under special supervision and 
+within the time frame prescribed by the syllabus. 
+We found the students to be hardworking, skilled and ready to undertake any related 
+work to their field of study and hence we recommend the award of partial fulfillment 
+of Bachelor’s degree of Electronics and Communication Engineering. 
+______________________________ 
+Project Supervisor 
+Er. Kobid Karkee 
+Department of Electronics and Computer Engineering, Thapathali Campus 
+ 
+_______________________________ 
+External Examiner 
+Er. Madan Neupane 
+General Manager, Civil Aviation Authority of Nepal, Kathmandu 
+_______________________________ 
+Project Coordinator 
+Er. Sudip Rana 
+Department of Electronics and Computer Engineering, Thapathali Campus 
+ 
+_______________________________ 
+Head of the Department 
+Er. Umesh Kanta Ghimire 
+Department of Electronics and Computer Engineering, Thapathali Campus 
+May, 2025  
+
+iii 
+ 
+COPYRIGHT 
+The author has agreed that the library, Department of Electronics and Computer 
+Engineering, Thapathali Campus, may make this report freely available for inspection. 
+Moreover, the author has agreed that the permission for extensive copying of this 
+project work for scholarly purposes may be granted by the professor/lecturer, who 
+supervised the proj ect work recorded herein or, in their absence, by the head of the 
+department. It is understood that the recognition will be given to the author of this report 
+and to the Department of El ectronics and Computer Engineering, IOE, Thapathali 
+Campus in any use of the material of this report. Copying of publication or other use of 
+this report for financial gain without approval of the Department of Electronics and 
+Computer Engineering, IOE, Tha pathali Campus and author’s written permission is 
+prohibited. 
+Request for permission to copy or to make any use of the material in this project in 
+whole or part should be addressed to department of Electronics and Computer 
+Engineering, IOE, Thapathali Campus. 
+  
+
+iv 
+ 
+ACKNOWLEDGEMENT 
+First, we would like to thank the Department of Electronics and Computer Engineering 
+for providing us with such a wonderful opportunity to learn and research on this project. 
+We appreciate the department’s assistance and recommendations in the selection an d 
+hopefully the successful completion of this project. 
+We would sincerely like to thank our supervisor Er. Kobid Karkee for his invaluable 
+guidance and feedback on this project. 
+We express our gratitude to every involved individual for their valuable guidance, 
+support, and insightful feedback, especially Er. Suwarna Lingden and Er. Devendra 
+Kathayat. Their expertise and encouragement have been a great support in shaping the 
+direction and scope of this project. 
+Additionally, we would like to thank all of our teachers, friends and other direct and 
+indirect contributors for their indispensable help, support and encouragement during 
+our study of this project. We are also grateful to the authors of various papers tha t we 
+have referenced for our project. 
+Anveshan Timsina    (Class Roll No.: 078/BEI/005)   
+Sandesh Dhital         (Class Roll No.: 078/BEI/034) 
+Saroj Nagarkoti        (Class Roll No.: 078/BEI/039) 
+Utsab Dahal              (Class Roll No.: 078/BEI/046) 
+  
+
+v 
+ 
+ABSTRACT 
+This project explores the development of a wireless charging system for rechargeable 
+batteries based on magnetic resonance coupling technology. The system is designed to 
+enable relatively efficient mid -range, contactless power transfer without requiring 
+precise docking between the charger and the device or battery to be charged. The power 
+transfer is facilitated through well -tuned LC circuits, operating at a shared resonant 
+frequency of around 1 MHz between transmitter and receiver coils, ensuring as minimal 
+of power loss as possible. The design focuses on optimizing coil geometry, materials, 
+and orientation to achieve acceptable performance across varying distances and 
+orientations. Additionally, the project aims to demonstrate the efficiency gains of using 
+a magnetic resonant coupling setup over an inductive coupling system and ultimately 
+contribute to the advancement of contactless charging, offering a solution that aligns 
+with the growing demand for innovative and convenient power transfer systems. 
+Keywords: Charging, Magnetic Resonance Coupling, Wireless Power Transfer, 
+Resonance  
+
+vi 
+ 
+TABLE OF CONTENTS 
+DECLARATION........................................................................................................... i 
+CERTIFICATE OF APPROVAL .............................................................................. ii 
+COPYRIGHT .............................................................................................................. iii 
+ACKNOWLEDGEMENT .......................................................................................... iv 
+ABSTRACT .................................................................................................................. v 
+List of Figures ............................................................................................................... x 
+List of Tables .............................................................................................................. xii 
+List of Abbreviations ................................................................................................ xiii 
+1. INTRODUCTION ................................................................................................ 1 
+1.1 Background Information ................................................................................. 1 
+1.2 Motivation ....................................................................................................... 2 
+1.3 Problem Statement .......................................................................................... 2 
+1.4 Objective ......................................................................................................... 3 
+1.5 Project Scope and Application ........................................................................ 3 
+1.5.1 Project Scope ....................................................................................... 3 
+1.5.2 Project Applications ............................................................................. 3 
+1.5.3 Project Limitation ................................................................................ 4 
+1.6 Report Organization ........................................................................................ 4 
+2. LITERATURE REVIEW .................................................................................... 5 
+3. REQUIREMENT ANALYSIS .......................................................................... 10 
+3.1 Hardware Requirements ................................................................................ 10 
+3.1.1 Signal Generator ................................................................................ 10 
+3.1.2 Oscilloscope ....................................................................................... 10 
+3.1.3 Self-made Inductor Coils ................................................................... 11 
+3.1.4 Voltage Regulator .............................................................................. 11 
+3.1.5 Rechargeable Battery ......................................................................... 12 
+
+vii 
+ 
+3.1.6 Transistors .......................................................................................... 12 
+3.1.7 Power Resistors .................................................................................. 12 
+3.1.8 Dual DC Power Supply ...................................................................... 13 
+3.1.9 Miscellaneous Electronics Components ............................................ 13 
+3.2 Software Requirements ................................................................................. 14 
+3.2.1 LTSpice .............................................................................................. 14 
+3.2.2 Proteus................................................................................................ 14 
+3.2.3 Ansys.................................................................................................. 14 
+3.2.4 PCB Wizard ....................................................................................... 14 
+3.3 Feasibility Analysis ....................................................................................... 14 
+3.3.1 Hardware Feasibility .......................................................................... 14 
+3.3.2 Economic Feasibility ......................................................................... 15 
+3.3.3 Timeframe Feasibility ........................................................................ 15 
+3.3.4 Health Feasibility ............................................................................... 16 
+4. SYSTEM ARCHITECTURE AND METHODOLOGY ................................ 17 
+4.1 Wireless Power Transfer System .................................................................. 17 
+4.2 Magnetic Resonance Coupling...................................................................... 18 
+4.3 Comparative Analysis of MRC and Inductive Coupling .............................. 19 
+4.4 Block Diagram .............................................................................................. 22 
+4.5 System Flowchart .......................................................................................... 24 
+4.6 Coil Design Parameters ................................................................................. 25 
+4.7 Transmitter End ............................................................................................. 27 
+4.8 Class B Power Amplifier............................................................................... 28 
+4.9 Receiver End ................................................................................................. 29 
+5. IMPLEMENTATION DETAILS ..................................................................... 31 
+5.1 Simulation ..................................................................................................... 31 
+5.1.1 Power Amplifier with series LC tank ................................................ 31 
+
+viii 
+ 
+5.1.2 Receiver Circuit ................................................................................. 32 
+5.1.3 Full System Simulation ...................................................................... 33 
+5.2 Physical Implementation ............................................................................... 34 
+5.2.1 Class B Amplifier .............................................................................. 34 
+5.2.2 Transmitting and Receiving Coils ..................................................... 34 
+5.2.3 Receiver Circuit ................................................................................. 36 
+6. RESULTS AND ANALYSIS ............................................................................. 38 
+6.1 Simulation Results......................................................................................... 38 
+6.1.1 Power Amplifier with Series LC tank ................................................ 38 
+6.1.2 Miniature Full System........................................................................ 40 
+6.2 Hardware Setup and Analysis ....................................................................... 44 
+6.2.1 Power Amplifier Output .................................................................... 44 
+6.2.2 Variation in Maximum Received AC Voltage with Distance ........... 45 
+6.2.3 Voltage Behavior in Magnetic Resonance Coupling ......................... 47 
+6.2.4 Variation in Received Voltage with Coil Orientation........................ 47 
+6.2.5 Power and Efficiency with Distance .................................................. 48 
+6.2.6 Comparison between MRC and Inductive Coupling ......................... 50 
+7. FUTURE ENHANCEMENT ............................................................................. 51 
+7.1 Integration of a High Frequency Oscillator................................................... 51 
+7.2 Size of the Receiving Coil ............................................................................. 51 
+7.3 Range and Efficiency of Power Transfer ...................................................... 51 
+8. CONCLUSION ................................................................................................... 53 
+9. APPENDICES ..................................................................................................... 54 
+Appendix A: Project Schedule .............................................................................. 54 
+Appendix B: Project Budget ................................................................................. 55 
+Appendix C: PCB Schematic of Class B Amplifier ............................................. 56 
+Appendix D: PCB Schematic of Receiver Circuit ................................................ 57 
+
+ix 
+ 
+Appendix E: Circuit Diagram of Colpitts Oscillator ............................................ 58 
+Appendix F: Summary of Plagiarism Report ....................................................... 59 
+Appendix G: Student and Supervisor Consultation Form .................................... 67 
+10. References............................................................................................................ 68 
+ 
+  
+
+x 
+ 
+List of Figures 
+Figure 3-1: Signal Generator ....................................................................................... 10 
+Figure 3-2: Oscilloscope .............................................................................................. 11 
+Figure 3-3: LM7805 Voltage Regulator ...................................................................... 11 
+Figure 3-4: Transistor .................................................................................................. 12 
+Figure 3-5: Power Resistor .......................................................................................... 13 
+Figure 3-6: Dual DC Power Supply ............................................................................. 13 
+Figure 4-1: Phases of wireless power transfer ............................................................. 17 
+Figure 4-2: Magnetic Resonance Coupling ................................................................. 18 
+Figure 4-3: Resonating Coils ....................................................................................... 20 
+Figure 4-4: System Block Diagram ............................................................................. 22 
+Figure 4-5: System Flowchart ...................................................................................... 24 
+Figure 4-6: Transmitter Circuit Diagram ..................................................................... 27 
+Figure 4-7: Power Amplifier ........................................................................................ 28 
+Figure 4-8: Receiver Circuit Diagram ......................................................................... 29 
+Figure 5-1: Transmitter Circuit .................................................................................... 31 
+Figure 5-2: Receiver Circuit ........................................................................................ 32 
+Figure 5-3: Isometric View of Coil .............................................................................. 33 
+Figure 5-4: Circuit Setup in Ansys .............................................................................. 33 
+Figure 5-5: Class B Amplifier...................................................................................... 34 
+Figure 5-6: Transmitting and Receiving Coils............................................................. 36 
+Figure 5-7:  Receiver Circuit in PCB ........................................................................... 37 
+Figure 6-1: Output of Class-B Power Amplifier (LTSpice) ........................................ 38 
+Figure 6-2: Output of Transmitting Circuit without Resonance (LTSpice) ................ 39 
+Figure 6-3: Output of Transmitting Circuit at Resonance (LTSpice) .......................... 40 
+Figure 6-4: Variation of efficiency with frequency (ANSYS) .................................... 41 
+Figure 6-5: Variation of coupling coefficient with separation (ANSYS) .................... 42 
+Figure 6-6: Inductance vs. Separation between Central Distance of Coil (ANSYS) .. 43 
+Figure 6-7: Variation of Practical Resonant Frequency with Distance between Coils 44 
+Figure 6-8: Output of Class-B Amplifier ..................................................................... 45 
+Figure 6-9: Variation in Maximum Received AC Voltage with Distance ................... 46 
+Figure 6-10: Received Voltage at Different Distances and Frequencies ..................... 46 
+
+xi 
+ 
+Figure 6-11: Comparison between the AC and DC Voltage in Magnetic Resonance 
+Coupling ....................................................................................................................... 47 
+Figure 6-12: Variation in Received Voltage with Coil Orientation ............................. 48 
+Figure 6-13: Variation of Output DC Power with Distance ........................................ 49 
+Figure 6-14: Variation of Output Efficiency with Distance ........................................ 49 
+Figure 6-15: Comparison between MRC and Inductive Coupling .............................. 50 
+Figure 9-1: PCB Top View of AB Amplifier .............................................................. 56 
+Figure 9-2: PCB Traces of AB Amplifier .................................................................... 56 
+Figure 9-3: PCB Top View of Receiving Circuit ........................................................ 57 
+Figure 9-4: PCB Traces of Receiving Circuit .............................................................. 57 
+Figure 9-5: Colpitts Oscillator ..................................................................................... 58 
+  
+
+xii 
+ 
+List of Tables 
+Table 9-1: Gantt Chart ................................................................................................. 54 
+Table 9-2: Cost Analysis .............................................................................................. 55 
+  
+
+xiii 
+ 
+List of Abbreviations  
+AC Alternating Current 
+CAD Computer-Aided Design  
+DC Direct Current 
+EMI Electromagnetic Induction 
+EMF Electromotive Force 
+FCC Federal Communications Commission 
+IEE Institute of Electrical and Electronics Engineers 
+ISM Industrial, Scientific, and Medical 
+LED Light Emitting Diode 
+Li-ion Lithium Ion 
+MCR-WPT Magnetic Coupling Resonant Wireless Power Transfer 
+PCB Printed Circuit Board 
+RMS Root Mean Square 
+RF Radio Frequency 
+SPICE Simulation Program with Integrated Circuit Emphasis 
+WPT Wireless Power Transfer 
+
+1 
+ 
+1. INTRODUCTION 
+“True Wireless Charging Using Magnetic Resonance Coupling” is a system to achieve 
+non-contact, mid-range power transfer allowing a low-power battery (or a device) to be 
+charged from a distance without precise docking. 
+1.1 Background Information 
+Nikola Tesla is considered one of the first scientists to pioneer research on wireless 
+power transfer technology, primarily through his invention of Apparatus for 
+Transmitting Electrical Energy a.k.a. Wardenclyffe Tower in the early 20th century [1]. 
+With no investors and Tesla himself being unable to fund it, the facility could never be 
+fully operational. The arrival of microwave technology, several decades later, would 
+rekindle the promise of wireless power that Tesla’s failure had all but killed [2]. 
+After more than a century of this, wireless chargers have come to be understood as 
+small devices that use electromagnetic induction to charge the supported electronics, 
+primarily by placing them on top of a coil housed inside a charging pad. In the current  
+age, living with an abundance of convenience is the norm and this contact -based 
+“wireless” charging is too inconvenient for an ever technically -evolving convenience-
+hungry public. As such, a wireless charger capable of charging without interconnecting 
+cords, at a significant distance seems to be the need of the hour. 
+Over the years, a lot of research and prototyping has gone into making such technology 
+a reality, primarily using two categories of wireless power transfer viz. Radiative power 
+transfer and Non-Radiative power transfer. Another, third category of wireless power 
+transfer: Acoustic a.k.a. Ultrasonic Reverberation based wireless power transfer is also 
+being researched these days although it is in relatively preliminary stages [3]. 
+Radiative power transfer includes Directive RF Power Beamforming and Non-directive 
+RF Power Transfer, whereas Non -Radiative power transfer includes Inductive 
+Coupling, Magnetic Resonance Coupling, and Capacitive Coupling [4]. The stage is 
+now set for us to weigh the strengths and drawbacks of all these technologies in order 
+to find the most feasible technique for our needs. 
+
+2 
+ 
+1.2 Motivation 
+Our hyperactive modern lives with excessive yet necessary screen -time are populated 
+with power-hungry electronic devices every direction we look in. Even slowing down 
+to charge all of these electrical devices becomes a nuisance. It is almost as though our 
+lives could not be imagined without our phones, laptops, earbuds, smart watches and 
+everything else that demands juice, which is why we can’t help but wonder if there 
+could be a better, easier way to charge them up. In such a situation, it is only natural for 
+us to innovate our way out of this ordeal and into convenience. With the increasing 
+emphasis on hassle -free charging, there exists a motivation for seamless charging 
+without paying much heed to the act of charging itself. The motivation stems from a 
+deep-seated commitment to simplify the charging process while fostering an 
+environment without charge anxiety and promoting other innovative applications of 
+wireless power transfer. This can only be made possible by relatively inexpensive 
+wireless charging t echnology which can charge a battery while maintaining a 
+respectable distance between the device and the charger. 
+Ultimately, our project seeks to encourage a shift towards a new generation of wireless 
+power suppliers bringing forth a time in the future (admittedly, far future), where the 
+word “charging” becomes obsolete. 
+1.3 Problem Statement 
+In contemporary lifestyles surrounded by tech, we are much too familiar with wireless 
+charging technology. However, none of the wireless chargers currently available in the 
+market transfer power through a substantial air gap which is to say our device needs to 
+be in contact and lined up properly with the charging pad of the charger that itself needs 
+to be connected to a power source and only then can the device be charged.  
+The “True Wireless Charging Using Magnetic Resonance Coupling” project aims to 
+create a power delivery system with a transmitter that can deliver a respectable amount 
+of power through air over some distance in order to charge a device/rechargeable 
+battery which the receiver is connected to.  
+
+3 
+ 
+1.4 Objective 
+• To develop a truly wireless charging system that eliminates interconnecting 
+cords, enabling seamless charging through the air 
+1.5 Project Scope and Application 
+1.5.1 Project Scope 
+The scope of this project lies in designing and developing a wireless charging system 
+using magnetic resonance coupling operating at the MHz range, capable of transferring 
+power over a range of up to around 30 centimeters and delivering a maximum output 
+of at least 0.5W to charge a rechargeable battery or small electronic devices. A proof-
+of-concept prototype has been  developed to demonstrate a scalable wireless power 
+transmission system that may be utilized for consumer electronics. 
+1.5.2 Project Applications 
+• Charging and Powering Small Devices: The project, with necessary amendments 
+to the output connector, provides a relatively cable -free method to power small 
+devices such as Arduino boards and also potentially charge other minor electronics 
+like smart watches, fitness trackers, earbuds, etc.  
+ 
+• A Proof of Concept with Commercialization Potential: The project serves as an 
+unmistakable proof of concept reinforcing the prospects of magnetic resonance 
+coupling as a viable wireless power transfer technique and can be used by the 
+scientific community as encouragement to further fund its research and 
+experimentation, with hopes of ultimately making the cost a nd efficiency 
+commercially feasible. 
+ 
+• Entertainment and Display: A contactless wireless charging system is inherently 
+magical to most non-experts, hence this project can be used to attract interest as a 
+novelty item in tech exhibitions and public displays. 
+
+4 
+ 
+1.5.3 Project Limitation 
+Despite its innovative design, any project is bound to have some limitations. Its primary 
+limitation is obviously its range. As the distance between the transm itter and receiver 
+increases, it is expected to see a sharp decline in the power efficiency to a point where, 
+even at best, it becomes unusable after ab out one third of a meter . This makes it 
+unsuitable for charging just about anything kept over said range (for instance; 
+locomotive devices, say, drones as they operate in far-away distances).  
+Moreover, the project supplies power, which might be sufficient for minor consumer 
+electronics but is miniscule when compared to the power large batteries as those in, say, 
+electric vehicles or inverters require. Additionally, only devices equipped with 
+compatible rece iver technology can be charged, limiting its universality and also, 
+metallic objects or other electronic devices in the vicinity may cause interference, 
+reducing efficiency or affecting system performance.  
+Ultimately, the project, as it currently stands, remains practically unusable as a user -
+friendly charger due to the enormous size of the receiving coil and the received power 
+being heavily reliant on coil orientation. 
+1.6 Report Organization 
+The report begins with an Introduction section providing background information, 
+objectives, and scopes. Following this, the Literature Review presents a synthesis of 
+existing research relevant to the project. The Requirement Analysis section delves into 
+project requirements, including hardware and software needs, along with a feasibility 
+study. System Architecture and Methodology sheds light on the system’s design, 
+including block diagram, flowchart, and in -depth circuit diagrams. Implementation 
+Details co ver practical aspects starting with simulated circuits, and then hardware 
+execution of those circuits. Results and Analysis detail project outcomes, encompassing 
+the simulation results, hardware performance analysis, and visual representations. 
+Future Enhancements propose potential improvements or extensions. The Conclusion 
+offers a summary of findings and recommendations for future work, while Appendices 
+contain supplementary materials supporting the main content of the report.  
+
+5 
+ 
+2. LITERATURE REVIEW 
+The seed of wireless power transfer has been residing in the consciousness of the 
+scientific community, at least in theory, ever since the study of electromagnetics picked 
+up steam in the 1800s through the derivation and illustration of many fundamental 
+principles of electromagnetics such as Ampere’s law, Biot-Savart’s law, Faraday’s law 
+as well as Maxwell’s equations. First loosely demonstrated by H.R. Hertz by 
+transmitting electricity over a tiny gap and later by Nikola Tesla with his extensive 
+study and experimentation on wireless power transfer based on microwave technology, 
+power transfer through an air-gap, over distances, has been a scientific reality for over 
+a century however it has never proven to be market -ready and it’ll likely still be some 
+time before that happens [4,5]. 
+Such a rich history of research and experimentation in this field has obviously led to 
+the evolution of wireless power transfer based on multiple, different techniques. 
+Fundamentally, in all these techniques, power (a.k.a. wireless force) is moved from the 
+transmitter to the receiver by utilizing different schemes i.e., coupling methods, RF 
+strategy, etc [3]. 
+Based on the different schemes of power transfer, advancement of wireless charging is 
+going primarily in three distinct ways viz. Radiative Wireless Charging, Non-Radiative 
+Coupling-based Wireless Charging and Acoustic or Ultrasonic Reverberation -based 
+Wireless Charging [6,4]. 
+The innovation that is Radiative Charging Technology uses diffused RF/microwave 
+(propagating at the speed of light with a frequency ranging from 300 MHz to 300 GHz) 
+as the medium to transmit energy. Energy transfer starts by converting AC to DC and 
+then DC  to RF using a magnetron. After traveling through the air, RF waves are 
+received by an antenna, which converts them back to DC. The efficiency depends on 
+received power, antenna matching, and effectiveness of the converter [3]. It has the 
+advantage of larg e effective charging distance (up to several kilometers) while also 
+being suitable for mobile applications. 
+
+6 
+ 
+One of the world's leading tech companies, Xiaomi, is working on radiative wireless 
+charging technology based on Directive RF Power Beamforming. This innovation 
+allows electronic devices to be charged remotely, delivering up to 5 watts of power 
+within a ra nge of several meters. The technology operates using advanced spatial 
+positioning and energy transmission techniques by employing a system of 144 antennas 
+to transmit millimeter-wide waves directly to the device through precise beamforming. 
+On the receiving end, Xiaomi has developed a miniaturized antenna array consisting of 
+a beacon antenna (which broadcasts the device's position to the transmitter) and a 
+receiving antenna array (which converts the millimeter-wave signals into power for the 
+battery) [7]. T his contributes to the overall cost and complexity of the system. 
+Moreover, although millimeter -wave technology is traditionally susceptible to 
+interruptions caused by physical obstacles [8], Xiaomi claims to have circumvented 
+such issues in its system [7]. As the product remains off-market, any and all claims are 
+yet to be properly substantiated.  
+Moreover, the efficiency of radiative technology is low when compared to other 
+contemporary wireless power transfer technologies [4]. Additionally, according to the 
+regulatory standards listed by the FCC as well as those specified in IEEE C95.1 -2005 
+standard, the aforementioned power beacons need to be constrained [9] so as to keep 
+the RF exposure levels under a permissible limit [10] which paints the technology as a 
+potential health risk. 
+On the other hand, Acoustic or Ultrasonic Reverberation-based Wireless Charging uses 
+piezoelectric effect to create ultrasonic waves for transmitting force through air as a 
+dielectric medium, with a capacity of 100 -200m in open air. Then, transverse 
+piezoelectric effect is used to convert those ultrasonic waves into electrical energy in 
+the receiver [11]. Advantages of acoustic-based wireless charging technology include 
+its compact size, resistance to electromagnetic interference, and ability to transfer 
+power through air, solid materials, or underwater making it superior for continuous 
+charging applications where other wireless charging methods may not be effective. 
+However, this is a nascent technology and needs to be studied further for applicability 
+[3]. 
+
+7 
+ 
+Finally, all Non-Radiative Wireless Charging technology works on the basic principle 
+of utilizing the coupling of the magnetic field between two coils for energy transmission 
+à la coupling-based wireless charging [12]. There are multiple approaches to achieving 
+said coupling viz. Inductive Coupling, Capacitive Coupling and Magnetic Resonance 
+Coupling [4].  
+Inductive Coupling is based on magnetic field induction that delivers electrical energy 
+between two coils. Inductive Power Transfer (IPT) takes place when a varying magnetic 
+field is generated across the receiver (secondary coil) by the transmitter (primary coil). 
+Such varying magnetic field induces a voltage across the secondary coil which can be 
+used for charging [3,4]. Inductive coupling is the principle behind most of the wireless 
+charging pads we see in the market today as recommended by the WPC [13]. It is also 
+how transformers operate. Although wireless power transfer through inductive coupling 
+offers advantages such as safe implementation and high efficiency in close distance 
+(typically less than a coil diameter) [6], its distance limit which ranges from a few 
+millimeters to a few centimeters (at best 20 cm due to low quality factors) [6] leaves a 
+lot to be desired. Further drawbacks of inductive coupling include eddy current losses, 
+EMI, and disturbance and high distortion in case of metallic obstructions. [14]. 
+Unlike the inductive charging technology, capacitive charging can be generated by 
+means of the electric field, where two metallic plates are placed facing each other so an 
+electric field can be generated between them resulting in electric current being induced 
+in the receiver [6]. It is to be noted that the achievable amount of coupling capacitance 
+varies with the available area of the device [15]. Capacitive coupling generally solves 
+the issues with conventional IPT with its negligible eddy -current loss an d better 
+misalignment performance. 
+It has been demonstrated that capacitive resonance can offer a theoretical efficiency of 
+90% when the overall quality factor is higher than 400 [16]. It posits its own challenges 
+though, such as low efficiency, low power density, and strong magnetic field emissions 
+[16]. 
+And, in Magnetic Resonance Coupling, electrical energy is generated and transferred 
+by the application of varying magnetic fields between resonant coils, on the basis of 
+
+8 
+ 
+evanescent-wave coupling [4]. While it has circuitry more complex than inductive or 
+capacitive coupling-based charging, magnetic resonance coupling -based charging not 
+only improves the efficiency of power transfer (as relatively little energy is lost to of f-
+resonant objects [17]) but also helps us achieve non -line-of-sight charging [4] making 
+it ideal for our motivation. Furthermore, the presence of different dielectrics doesn’t 
+really affect magnetic field coupling as much [18]. Overall, the magnetic coupl ing 
+resonant wireless power transfer system is considered to be the most promising wireless 
+power transfer (WPT) method because of its considerable transmission power, high 
+transmission efficiency, and acceptable transmission distance [19]. This project wo rks 
+on the basis of Magnetic Resonance Coupling and will be further explored in the 
+methodology section. 
+In 2007, a group of MIT engineers built two identical helical copper coils each of radius 
+30 cm, height 20 cm and 5.25 turns using a wire of diameter 3 mm. Although the pitch 
+i.e. the spacing between loops of the helical coil was not perfectly uniform, at a resonant 
+frequency of around 10 MHz, a 60 -watt bulb was powered at a distance of 2 meters 
+(which was 8 times their coil radius) with 40 percent efficiency using magnetic 
+resonance coupling. Furthermore, no appreciable loss of efficiency was seen when 
+foreign objects such as metal, wood, electronic devices or even humans were placed 
+between the coils, even in cases where they completely obstructed the line of sight [17]. 
+This is consistent with the expectation in wireless power transfer using magnetic 
+resonance coupling. 
+In 2015, a group of scientists from Shenyang, China, using magnetically coupled 
+resonator coils of diameter 15 cm, achieved an efficiency of 85% at a distance of 10 cm 
+and 45% at a distance of 20 cm [20] further solidifying our understanding that a larger 
+coil (as used by the MIT engineers [17] for instance) is essential in transferring power 
+over more than a meter provided that a copper coil be used. 
+Likewise, in 2016, engineers from Wuhan University of Science and Technology 
+demonstrated a mid-range power transfer system capable of delivering 20W power at a 
+distance of 1.1 meters with efficiency of just over 20 percent. It was achieved with a 
+coil having a radius of 20 cm and 17 turns made up of Litz cable with 1200 strands to 
+reduce the skin effect hence achieving better efficiency [21]. 
+
+9 
+ 
+The recent research in wireless power transfer posits that coil geometry (structure) is 
+the most important factor in a WPT system, which helps to increase the distance and 
+efficiency in any applications [22]. As evident from the plethora of experiments don e 
+using it, at the moment, a relatively large helical coil is considered the best alternative 
+for WPT using magnetic resonance coupling, especially for omnidirectional off -axis 
+transmission. However, in a very recent 2024 research, a novel square -hexagonal 
+hybrid coil design has been proposed having a 17% better coupling coefficient in 
+comparison to traditional coil designs [23].  
+The efficiency of a circular coil is generally better in shorter distances when the 
+transmitter and receiver are exactly face-to-face with each other, however. A group of 
+students from Lahore University, in 2017, achieved a maximum efficiency of 75% at a 
+distance of 20 cm using circular coils with ferrite core and the use of a resonant 
+frequency as low as 100 KHz seems to have protected them from skin effect commonly 
+seen frequencies at the MHz range [24]. 
+  
+
+10 
+ 
+3. REQUIREMENT ANALYSIS 
+The system is to be set up to supply appreciable power over a considerable distance. As 
+this is primarily a hardware -focused project, most requirements are also hardware 
+components however there are also a few software requirements as discussed below: 
+3.1 Hardware Requirements 
+Hardware components consist of  amplifiers, rectifiers and many other miscellaneous 
+electronics components as presented below. It is ensured that the majority of these 
+components are functional in very high frequency range (100s of KHz to MHz range). 
+3.1.1 Signal Generator 
+A Signal Generator is a device designed to produce electrical signals with specific 
+characteristics such as amplitude, wave form type, and frequency. In this  project, it 
+serves as the sinusoidal input signal source, operating in the high -frequency range 
+(MHz). 
+ 
+Figure 3-1: Signal Generator 
+3.1.2 Oscilloscope 
+Oscilloscope tests and displays voltage signals as waveforms, visual representations of 
+the variation of voltage over time. The signals are plotted on a graph, which shows how 
+the signal changes in real time. 
+
+
+11 
+ 
+ 
+Figure 3-2: Oscilloscope 
+3.1.3 Self-made Inductor Coils 
+Two pairs of inductor coils made using copper wire wound over an insulating medium 
+(Styrofoam) is the focal point of this wireless power transfer system. Self-made helical 
+coils with a uniform pitch and a large diameter were required. 
+3.1.4 Voltage Regulator 
+A LM7805 voltage regulator, capable of maintaining 5V was used to regulate a constant 
+DC voltage. 
+ 
+Figure 3-3: LM7805 Voltage Regulator 
+
+
+12 
+ 
+3.1.5 Rechargeable Battery 
+A rechargeable battery is used to demonstrate effective wireless power transfer using 
+magnetic resonance coupling.  
+3.1.6 Transistors 
+TIP41 and TIP42 which are high-power Bipolar Junction Transistors (BJTs) commonly 
+used in amplification applications are integral parts of the amplifier setup. TIP41 is an 
+NPN transistor, while TIP42 is a PNP transistor, making them ideal for complementary 
+circuit configurations.  
+ 
+Figure 3-4: Transistor 
+3.1.7 Power Resistors 
+Power resistors are designed to dissipate significant amounts of electrical power as heat, 
+making them essential for current limiting, voltage division, and load management in 
+high-power circuits. Power resistors of various resistances like 1Ω, 4.7Ω, 10Ω, and 33Ω 
+with a 10W power rating were used to handle substantial current flow while maintaining 
+circuit stability.  
+
+
+13 
+ 
+ 
+Figure 3-5: Power Resistor 
+3.1.8 Dual DC Power Supply 
+A dual DC power supply commonly found in electronics labs, capable of supplying up 
+to 35V and 2A was used as the dc supply for this project. It allows precise voltage and 
+current control, making it ideal for testing and experimentation. 
+ 
+Figure 3-6: Dual DC Power Supply 
+3.1.9 Miscellaneous Electronics Components 
+Other miscellaneous electronics components like low -power resistors, tunable and 
+fixed capacitors, inductors, diodes (1N4007, FR309) all contribute in making up the 
+entire circuit for wireless power transfer. 
+
+
+14 
+ 
+3.2 Software Requirements 
+3.2.1 LTSpice 
+LTspice is a free and high -performance SPICE (Simulation Program with Integrated 
+Circuit Emphasis) simulator used to analyze electronic circuits. It comes with an 
+integrated graphical waveform viewer to help analyze circuit behavior easily. 
+3.2.2 Proteus 
+Proteus is also an electronic circuit simulation software with the ability to simulate both 
+analog and digital circuits along with the feature of step -through debugging for 
+embedded code. 
+3.2.3 Ansys 
+Ansys is a multi-physics simulation software widely used for engineering simulations, 
+including structural analysis, electromagnetics, and thermal analysis. In our project, it 
+has been used to simulate the wireless power transfer between transmitter and receiver 
+by taking into account the distance between them. 
+3.2.4 PCB Wizard 
+PCB Wizard is a commonly used app to design custom PCBs. It was used to convert 
+our schematic diagram into a fulfilling PCB design.  
+3.3 Feasibility Analysis 
+Different feasibility aspects viz. economical, technical, timing and health -related 
+feasibility for the project were studied and the project has been made to fit all the aspects 
+of feasibility albeit by limiting its scope when necessary. 
+3.3.1 Hardware Feasibility 
+The project’s hardware setup includes a rectifier, a signal generator, self-made inductor 
+coils (wired around a S tyrofoam), and a power amplifier using TIP41 and TIP42 
+
+15 
+ 
+transistors. Testing with readily available components showed promising results. 
+However, building a high -frequency Class E amplifier or other advanced power 
+amplifiers proved impossible due to the unavailability of suitable high -switching-
+frequency MOSFETs in the local market. Additionally, the thickest available laminated 
+copper wires were 1.626 mm thick, limiting the produced magnetic field and also 
+increasing coil resistance, ultimately affecting system efficiency. 
+Due to these limitations, ultimately, a BJT -based amplifier proved as the best option, 
+providing an acceptable solution with the available resources. Furthermore, the 
+unavailability of components like a crystal oscillator of desired frequency, and essential 
+instruments like the LCR meter and spectrum analyzer vastly limited the precision and 
+analysis capabilities of the project. Despite these challenges, the project progressed by 
+adjusting and adapting the system to the available hardware. 
+3.3.2 Economic Feasibility 
+The economic analysis of the project primarily revolves around cost estimation, 
+covering both initial investment and ongoing expenses. This includes assessing the cost 
+of various components as required. Most of the components used are relatively 
+inexpensive and readily available. How ever, importing a few state -of-the-art 
+components from different countries would incur huge shipping fees, which are not 
+possible due to budget constraints. The overhead expenses, such as equipment cost and 
+facilities, though, do not need to be factored in, as the project primarily uses equipment 
+available through shared cooperation between peers and those available in the 
+electronics lab. A detailed cost breakdown proving the economic feasibility of the 
+project is available in Table 9-2. 
+3.3.3 Timeframe Feasibility 
+The project was divided mainly in two phases. The first phase i.e. the simulation phase 
+involved realizing the entire functionality in a virtual environment along with observing 
+the change in output when different values of components are used. And, the se cond 
+phase involved the implementation of those simulated circuits in a physical 
+environment, all while continuous research carried on in the background. The overview 
+
+16 
+ 
+of the project schedule can be seen in the Appendix Section at Table 9 -1. The 
+completion of the project seems feasible with respect to time. 
+3.3.4 Health Feasibility 
+The health feasibility of our project can be assessed based on existing research on the 
+biological effects of MRC -based WPT. According to a study published in the 
+International Journal of Environmental Research and Public Health , exposure to 
+MRC-WPT under controlled conditions did not show any significant genotoxic effects 
+on human fibroblast cells [ 26]. The study evaluated key genetic markers, including 
+DNA strand breaks, cell growth, and mutation rates, and found no statistically 
+significant differences b etween exposed and control samples. While the study was 
+conducted at a 12.5 MHz resonant frequency with a higher power transfer level (200W 
+input power), the findings suggest that WPT exposure within the ICNIRP safety 
+guidelines does not pose detectable ce llular genotoxicity risks. Although testing of 
+health risks was not done for this project, since it operates at a much lower power level 
+and a comparatively lower frequency (1 MHz), the potential health risks are likely even 
+lower, making it feasible from a health perspective.  
+
+17 
+ 
+4. SYSTEM ARCHITECTURE AND METHODOLOGY 
+4.1 Wireless Power Transfer System 
+ 
+Figure 4-1: Phases of wireless power transfer 
+Any and all wireless transfer systems generally work in two phases: Power Electronics 
+and Coil Design. Power Electronics is the backbone of any WPT system as it governs 
+how electrical energy is processed, converted and delivered efficiently. It involves 
+circuits that generate, control, and regulate the power before  it reaches the transmitter 
+coil. The power electronics portion of a WPT system generally includes inverters, 
+oscillators, amplifiers, etc. 
+While power electronics ensure efficient energy generation and control, coil design 
+determines how effectively that energy is transferred. The coil and its design are 
+responsible for the actual transfer of energy between the transmitter and receiver. The 
+efficiency, range, and stability of power transfer heavily depend on how well the coils 
+are designed, tuned, and positioned. A well -optimized coil system ensures maximum 
+coupling, minimizes energy loss, and operates effectively at the desired resonant 
+frequency. Also, according to Faraday’s laws of electromagnetism , the magnitude of 
+the EMF induced in the receiver coil is directly proportional to the rate of change in 
+magnetic flux linked with the coil [25]. 
+
+
+18 
+ 
+∴ E = −N 𝑑∅
+𝑑𝑡 (4-1) 
+Where, N is number of turns in coil, ∅ is magnetic field associated with coil. 
+High frequency causes a rapid change in magneti c flux and according to equation          
+(4-1), more rapid the change in flux, higher will be EMF induced, therefore frequency 
+of transmission also plays a vital role in transmission of energy. The additional 
+influence of transmission frequency will be explored in the later sections. 
+4.2 Magnetic Resonance Coupling 
+ 
+Figure 4-2: Magnetic Resonance Coupling 
+Magnetic Resonance Coupling is a non -radiative technique of wireless power transfer 
+based on resonance, in which the energy (or power) is transferred between two objects 
+(coils) through their resonant magnetic fields. A high -frequency alternating current is 
+generated from a high-frequency oscillator or inverter power supply and passed into the 
+transmitting coil to generate an alternating high -frequency magnetic field in the space 
+around the coil. This high-frequency magnetic field, when passed through the receiving 
+coil, generates in it a high -frequency induction current. Then, finally, through the 
+secondary energy conversion links (rectifier and filter), delivers a stable electric energy 
+to the load [19]. 
+It uses a resonant LC circuit to generate a time-varying magnetic field. The transmitter 
+coil and capacitor form an LC circuit. When the AC signal matches the resonant 
+frequency, the LC circuit achieves resonance, where energy oscillates between the 
+inductor (coil) and the capacitor.  
+
+
+19 
+ 
+The resonant frequency is given by: 
+∴ fr =  1
+2π√LC
+ (4-2) 
+Where, fr = Resonant frequency, L = Inductance, C = Capacitance. 
+Formula for Coil Inductance: 
+𝐿𝑤 =  √(𝜋𝐷𝑐)2 + 𝑆2 (4-3) 
+𝐿 =   𝑁2𝐷𝑐
+18𝐷𝑐 + 40𝐿𝑤
+ (4-4) 
+Where, Dc is coil diameter, N is number of turns in the coil, S is coil spacing or pitch, 
+Lw  is length of wire and L is inductance in micro henries. 
+Once the resonant frequency and inductance is determined, a capacitor that aligns with 
+the calculated inductance L to achieve the desired resonant frequency will be chosen 
+which is given by: 
+∴ C = 1
+4π2fr2L2 (4-5) 
+4.3 Comparative Analysis of MRC and Inductive Coupling 
+If only inductive coupling is considered, the coupling factor is given by: 
+𝑘 = 1.4 ( 𝑅1𝑅2
+𝑅1
+2 + 𝑟2)
+3
+2
+ 
+(4-6) 
+Where R i is the radius of i th coil and r is the distance between their centers. The 
+dependence with r in the above equation is very important. In fact, as will  be 
+demonstrated later, power coupling depends on r -6 showing why the receiver needs to 
+be very close in order to use non-resonant magnetic coupling and how the coupling can 
+
+20 
+ 
+be greatly enhanced by using r esonance even when the distance between coils is 
+increased. 
+ 
+Figure 4-3: Resonating Coils 
+The figure shows series resonant circuits on both sides of the coupled inductors. The 
+resonators are assumed to be synchronous, meaning they operate at the same resonant 
+frequency: 
+𝜔𝑜 = 1
+√𝐿1𝐶1
+= 1
+√𝐿2𝐶2
+ (4-7) 
+The Kirchhoff voltage equations for Figure (4-3) are: 
+( 1
+𝑗𝜔𝐶1
++ 𝑗𝜔𝐿1 + 𝑅1) . 𝐼1 + 𝑗𝜔𝑀𝐼2 = 𝑉1 (4-8) 
+𝑗𝜔𝑀𝐼1 + ( 1
+𝑗𝜔𝐶2
++ 𝑗𝜔𝐿2 + 𝑅2) . 𝐼2 = 0 (4-9) 
+Here, I₁ and I₂ are the currents in the primary and secondary circuits, M is the mutual 
+inductance between the inductors and V₁ is the voltage applied to the primary circuit. 
+At resonance (ω = ω₀), the reactive components (jωL and 1/jωC) cancel out, leaving 
+only the resistive components.  
+
+
+21 
+ 
+𝐼1 = 𝑉1
+𝑅1
+ (4-10) 
+𝐼2 = − 𝑗𝜔𝑀𝐼1
+𝑅2
+= − 𝑗𝜔𝑀𝑉1
+𝑅1𝑅2
+ (4-11) 
+Therefore, the output power P2, i.e., the power dissipated on the resistance R2, is given 
+by: 
+𝑃2 = 𝑅2𝐼2
+2 = 𝜔2𝑀2|𝑉1|2𝑅2
+2(𝑅1𝑅2)2  (4-12) 
+While the power P1, dissipated on the resistance R1, is: 
+𝑃1 = |𝑉1|2
+2𝑅1
+ (4-13) 
+The power transfer efficiency is given by the ratio (P₂ / P₁): 
+𝑃2
+𝑃1
+= 𝜔2𝑀2𝑅1𝑅2
+(𝑅1𝑅2)2 = 𝜔2𝑘2𝐿1𝐿2
+𝑅1𝑅2
+=  𝑘2𝑄1𝑄2 (4-14) 
+The above equation shows that the power transfer depends on the square of the 
+coupling coefficient multiplied by the quality factors of the resonators. As previously 
+stated, the inductive coupling coefficient decays as r-6. This rather fast decay can be 
+mitigated by using additional resonating circuit(s), each of which increase the power 
+transfer ratio by Q times, providing a means for midrange power transfer.  
+
+22 
+ 
+4.4 Block Diagram 
+This wireless charging system operates based on magnetic resonance coupling. Below 
+is an explanation of the complete workflow and a corresponding block diagram. 
+ 
+Figure 4-4: System Block Diagram 
+• AC Power Supply: The system begins with an AC power supply that provides 
+the necessary energy for the wireless charging system. It is typically drawn from 
+a standard AC mains source (220V, 50Hz). 
+ 
+• Signal Generator: The AC power runs a signal generator, which is a special -
+purpose oscillator capable of producing sine, square, and triangle waveforms 
+
+
+23 
+ 
+and can be used to generate a stable AC signal with desired frequency  
+(calculated resonant frequency). 
+ 
+• Class B Amplifier: The oscillator's output, generally a low power signal, is sent 
+to a class B amplifier that boosts the signal to the required power level. 
+ 
+• Transmitter Coil: The output signal from the amplifier is matched and fed to 
+the transmitter coil, which is wound using copper wire for high -frequency 
+operation. The transmitter coil transmits a resonant magnetic field, which 
+extends into the surrounding space. 
+ 
+• Magnetic Field Propagation : The resonant magnetic field generated by the 
+transmitter coil propagates through the air, where it interacts with the receiver 
+coil placed in its vicinity. 
+ 
+• Receiver Coil : The receiver coil, connected electrically to the device to be 
+charged (e.g., a smartphone), captures the magnetic field and induces an AC 
+current in the coil at the same resonance frequency as transmitted. The induced 
+AC current is directly proportional to the strength of the magnetic field. 
+ 
+• Rectifier Circuit and Filter : The induced AC current is fed into a rectifier 
+circuit, which uses diodes to convert the AC signal into DC. The rectifier 
+ensures that only the DC component is captured for battery charging. After 
+rectification, the DC signal is still somewhat rippled. A smoothing capacitor is 
+used to filter out these ripples and provide a stable DC output suitable for 
+charging the device's battery 
+ 
+• Voltage Regulator: The smooth DC voltage is then passed through a voltage 
+regulator (e.g., LM7805) to regulate the voltage to the required level and 
+maintain a consistent current flow for efficient battery charging. 
+ 
+• Battery Charging : Finally, the regulated DC power is sent to the device's 
+battery for charging. The system ensures that the device receives the correct 
+
+24 
+ 
+charging voltage and current and provides auto cutoff along with LED to 
+indicate when charging has stopped. 
+ 
+4.5 System Flowchart 
+ 
+Figure 4-5: System Flowchart 
+The flowchart in Figure (4 -5) illustrates the workflow of a wireless power transfer 
+system using magnetic resonance coupling. Here's a brief explanation of each stage: 
+• Start: The system begins with the input power supply. 
+• Sinusoidal AC Input (220V, 50Hz): AC mains power is fed into the system. 
+• High Frequency AC Generation: The 50 Hz AC signal is then passed to the 
+signal generator which gives a high frequency but low power sinusoidal signal. 
+• Amplification: The s ignal generated by the signal generator  is amplified to 
+increase its power. 
+• Impedance Matching: A matching network ensures maximum power transfer 
+to the transmitter coil by minimizing reflection losses. 
+
+
+25 
+ 
+• Transmission (Series LC Tank) : The transmitter series LC tank generates a 
+time-varying magnetic field at the resonance frequency. 
+• Time-Varying Magnetic Field: The magnetic field propagates to the receiver 
+coil wirelessly. 
+• Receiving (Parallel LC Tank): The receiver coil, which is a parallel LC tank, 
+captures the magnetic flux. 
+• Rectification and Filtration :  Rectification includes conversion of received 
+AC signal into pulsating DC which is then filtered using a smoothing capacitor. 
+• Voltage Regulation: It includes a djusting voltage to meet battery charging 
+requirements. 
+• Charging: The processed DC power is used to charge the device's battery. 
+• Charging Completion Check: The system monitors the charging state: 
+a. If charging is complete, it triggers the cutoff circuit  to stop power 
+transfer. 
+• If charging is not complete, the process continues. 
+• Trigger Cutoff Circuit: Prevents overcharging and stops the system safely. 
+• Stop: The process concludes when the battery is fully charged or manually 
+stopped. 
+ 
+4.6 Coil Design Parameters 
+Inductors with the same quantitative value of inductance, depending on various metrics 
+such as the thickness of winding wire, total number of turns, pitch, coil diameter etc., 
+might show different characteristics  i.e., inductance isn’t the only metric to be 
+considered when designing the coils. 
+Apart from inductance which is rudimentary for achieving resonance and maximizing 
+power transfer, another important metric to be considered for transmission distance is 
+the magnetic field intensity. With the increase in magnetic field intensity of the coils, 
+the distance at which magnetic coupling can occur also increases, increasing the overall 
+power transmission distance. 
+The magnetic field of a helical coil is given by: 
+
+26 
+ 
+∴ B = 𝜇𝑜𝑛𝐼 (4-15) 
+Where, 𝜇𝑜 is permeability of the free space, n is number of turns per unit length and I 
+is current flowing through the coil 
+Likewise, the inductance of helical coil is given by: 
+ 
+∴  𝐿 = 𝜇𝑜𝑁2𝐴
+𝑙  
+(4-16) 
+Where, 𝜇𝑜 is permeability of the free space, l is length of the coil, N is total number of 
+turns and A is the cross-sectional area of the coil. 
+There is a trade-off between magnetic field intensity and inductance which needs to be 
+balanced to get an inductor of desired inductance while also allowing it to have an 
+appreciable magnetic field intensity. 
+From equations (4 -15) and (4 -16), the variation in magnetic field intensity and 
+inductance can be clearly seen based on the variation in different governable 
+parameters. Firstly, the diameter (thickness) of the wire. As the thickness of wire 
+increases, the inductance of the coil increase s drastically but the magnetic field 
+decreases as the number of turns per unit length decreases, decreasing the field strength 
+as well as the resonant frequency.  
+Secondly, the pitch of a coil, which is the axial distance between adjacent turns, 
+significantly influences both the magnetic field and inductance of the coil. A low pitch 
+increases the mutual coupling between adjacent turns, leading to a stronger and more  
+concentrated magnetic field while also resulting in higher inductance with the turns 
+being packed more densely, creating a greater ability to store magnetic energy. This, 
+however, does not mean the pitch can be lowered as much as possible to maximize both 
+magnetic field intensity and inductance. A tightly wound coil with a low pitch also 
+tends to have higher parasitic capacitance ultimately interfering with high -frequency 
+performance and causing unwanted resonance effects. Ultimately, the ideal pitch of the 
+coil needs to be selected through repeated observation in different conditions. 
+
+27 
+ 
+Thirdly, with the increase in coil diameter, the cross-sectional area A increases leading 
+to an increase in inductance because a larger coil can store more magnetic energy due 
+to its greater area. On the other hand, an increase in coil diameter spreads the magnetic 
+field over a wider area, but it reduces the field intensity at the center. A smaller coil 
+results in a more concentrated magnetic field at the center of the coil, which is beneficial 
+for applications requiring a focused field; however, a disperse albeit slightly less intense 
+field proves ideal for a wireless charging system claiming to make do with imprecise 
+docking. 
+4.7 Transmitter End 
+ 
+Figure 4-6: Transmitter Circuit Diagram 
+
+
+28 
+ 
+The transmitter circuit design begins with an AC input voltage (say, Vin, which is not 
+shown in above circuit) which is passed to the function generator which generates a 
+high frequency sinusoidal voltage but with low power. The use of a signal generator 
+allows dynamic changing of the transmission frequency. The capacitors C1 and C2 are 
+used to nullify the dc offset of the sinusoidal signal. The rest of the circuit is a standard 
+Class B Amplifier to amplify the power of the signal given by the signal genera tor 
+whose output is connected to a resistor R5 in order to draw current. Then comes the 
+transmitting LC tank. The transmitter coil and capacitor C4 form a series LC tank 
+circuit, which is made to resonate at a specific frequency to generate the alternating 
+magnetic field. This magnetic field is crucial for coupling with the receiver circuit, 
+enabling efficient wireless power transfer. 
+4.8 Class B Power Amplifier 
+ 
+Figure 4-7: Power Amplifier 
+
+
+29 
+ 
+The power amplifier of choice: Class B Amplifier consists of a system of two transistors 
+(one NPN and another PNP)  used in complementary arrangement . They share the 
+output load but handle opposite halve s of the input signal cycle. VCC provides the 
+positive voltage to power the transistor, and VEE is used for negative bias purposes i.e., 
+for providing the necessary voltage difference to operate the complementary pair 
+effectively. 
+C1 and C2 are connected to the bases of the transistors to nullify  any DC offset of the 
+AC voltage. R1, R2, R3, R4 are biasing resistors, with R1 and R2 maintaining a voltage 
+divider circuit to set the operating point and provide proper voltage to the base  of the 
+NPN transistor, and R4 and R3 doing the same for the complementary PNP transistor . 
+The biasing of each transistor is done so that it starts conducting when it goes above its 
+base-emitter threshold (at around 0.7V for NPN, - 0.7V for PNP). In positive half cycle, 
+the NPN transistor conducts, driving the current through load whereas in the negative 
+half cycle , the  PNP conducts driving current through load in opposite direction  
+essentially reconstructing the full waveform  (push-pull operation). The capacitor C3 
+smoothens out the output voltage by filtering out ripple and sudden voltage changes. 
+4.9 Receiver End 
+ 
+Figure 4-8: Receiver Circuit Diagram 
+The circuit in Figure (4 -8) serves as a battery charger with an automatic cutoff 
+mechanism, utilizing a relay to disconnect the battery once it is fully charged. The input 
+AC signal is filtered by the inductor (L1) and rectified by the bridge rectifier (D1–D4) 
+to produce pulsating DC.  
+
+
+30 
+ 
+The pulsating DC is then smoothed by the capacitor (C1) to reduce ripple, and the 
+voltage regulator (U1) provides a stable dc output for the control circuitry. 
+The potentiometer (RP1) is used to adjust the cutoff voltage. When the battery voltage 
+reaches a set threshold (determined by the RP1), the cutoff mechanism will activate. 
+The relay ( U2) plays a key role in automatically disconnecting the battery when it 
+reaches full charge. A control circuit, comprising the transistor (Q1), resistors (R1, R2), 
+and capacitor ( C3), drives the relay based on the battery's charge state. The relay is 
+connected to the collector of the transistor. The base of the transistor is co nnected to 
+the potentiometer and through R2 to the battery voltage. Initially, the battery voltage is 
+lower than the threshold set by the potentiometer keeping the transistor ON, energizing 
+the relay coil and allowing current to flow to the battery for charging. When the battery 
+voltage exceeds the threshold set by the potentiometer, the voltage at the transistor’s 
+base becomes insufficient to keep it ON and the transistor turns OFF, de-energizing the 
+relay coil. This disconnects the input power from the ba ttery, stopping the charging 
+process to prevent overcharging. 
+The circuit also includes two LEDs for status indication: 
+Red LED (with R1) i ndicates that the battery is currently charging, as the relay is 
+engaged. Green LED (with R3) lights up when the relay is deactivated, signaling that 
+the battery is fully charged and the charging process has been stopped.  
+A diode (D2) protects the transistor and other circuit components from voltage spikes 
+generated by the collapsing magnetic field in the relay coil.  A diode (D5) is placed in 
+series with the battery to prevent reverse current flow, ensuring that the battery does 
+not discharge back into the circuit when the charger is turned off or the relay is open 
+  
+
+31 
+ 
+5. IMPLEMENTATION DETAILS 
+Implementation of the whole project was done in phases, starting with individual 
+simulation and physical execution to ultimately combine them into a single package. 
+5.1 Simulation 
+5.1.1 Power Amplifier with series LC tank 
+ 
+Figure 5-1: Transmitter Circuit 
+The complementary system of the transistors TIP41 (NPN) and TIP42 (PNP) was 
+chosen due to their high collector current rating and easy availability. In this 
+configuration, Q1 (TIP41) amplifies the positive half-cycle, while Q2 (TIP42) amplifies 
+the negative half-cycle of the input signal. 
+
+
+32 
+ 
+Dual voltage supply of 9V and -9V were used as VCC and VEE to provide the necessary 
+voltage swing to the transistors. The values of bias resistors were chosen as shown in 
+Figure (5-1) essentially through hit and trial. Two capacitors of 10uF connected to the 
+bases blocked any input DC offset while allowing the AC signal to pass through. 
+Likewise, c oupling capacitor C4 , also  of 10uF , ensured only amplified AC signal 
+passed through load.  The series LC tank is then connected to the load resistor of the 
+amplifier 
+5.1.2 Receiver Circuit 
+The receiver circuit that is supposed to be powered by the induced voltage is simulated 
+using an AC voltage which is rectified and regulated. 
+ 
+Figure 5-2: Receiver Circuit 
+
+
+33 
+ 
+5.1.3 Full System Simulation 
+ 
+Figure 5-3: Isometric View of Coil 
+Although a completely one -to-one imitation of the desired circuit proved challenging 
+to simulate due to the limitation of the available version of the simulation software 
+Ansys, a miniature model with number of turns 3, diameter 3 cm, diameter of wire 4 
+mm, pitch of 3 mm and length of the coil 2.1 cm, ultimately having the value of 
+inductance about 100 times smaller  than that of  the physical coil,  was simulated as 
+shown in Figure (5-4). 
+ 
+Figure 5-4: Circuit Setup in Ansys 
+ 
+
+
+34 
+ 
+5.2 Physical Implementation 
+5.2.1 Class B Amplifier 
+ 
+Figure 5-5: Class B Amplifier 
+Figure (5-5) Although they generate a lot of heat (which the heat sinks help dissipate), 
+TIP41C and TIP42C can handle up to 5A of current making them ideal for any BJT -
+based power amplifier. 
+5.2.2 Transmitting and Receiving Coils 
+At resonance, since the inductive reactance of an inductor is exactly equal to the 
+capacitive reactance of a capacitor, the quality factor is given by: 
+∴ 𝑄 = 𝑋𝐿
+𝑅 = 𝑋𝑐
+𝑅 = 2𝜋𝑓𝜇𝑜𝜇𝑟𝑁2 ∗ 𝜋𝑟2
+𝑅 ∗ 𝑙  (5-1) 
+Where, f is the resonant frequency, 𝜇𝑜 is the permeability of free space, 𝜇𝑟is the relative 
+permeability of a material (air, in this case), N is the number of turns in the coil, r is the 
+radius of the coil, R is the resistance and l is the length of coil. 
+
+
+35 
+ 
+Here, the variables that can be controlled readily are N, r and R to an extent  by using 
+efficient materials. However, as the number of turns goes on increasing, the resistance 
+of the coil also increases which has a negative effect on the quality factor hence there 
+is a trade-off. Likewise, the radius of the coil needs to be in check to keep the coil at a 
+convenient size i.e. the values need to be picked so as to maintain the optimum quality 
+factor. 
+The calculation f or the resonant frequency in equation (4 -1) and subsequ ently, the 
+quality factor in equation (5-1) seem simple enough, however the simplicity of these 
+formulas conceal the issues that picking a less than optimal resonant frequency can 
+cause in the power transmission. The biggest among these issues is skin effect. Skin 
+effect is the tendency of an alter nating current (AC) to become distributed within a 
+conductor such that the current density is largest near the surface of the conductor and 
+decreases exponentially as the depth increases i.e . as the closeness to the centre of the 
+conductor decreases. The current flows almost exclusively at the “skin” of the 
+conductor, between the outer surface and a level called the skin depth. 
+∴ 𝛿 = √
+𝜌
+𝜋𝑓𝜇 (5-2) 
+Where, 𝛿 is skin depth, f is frequency of AC signal and 𝜇 is the permeability of 
+material. 
+Equation (5-2) affirms that frequency of transmission is the primary governable factor 
+affecting skin depth. As the frequency increases, the skin depth goes on decreasing such 
+that at very high frequencies, however thick the wire forming the coils may be, only a 
+narrow section of said wire has an y appreciable current density for conduction. Thus, 
+it becomes essential to pick the values of inductance and capacitance in the resonant 
+LC circuit to minimize skin effect. However, picking a resonant frequency too small 
+limits the quality factor.  
+Keeping all of this into account, the coil was to be designed. Due to the lack of an 
+accessible simulation environment to see how the changes in the number of turns in the 
+coil, its alignment and wire size affects the power transfer, two helical coil pairs , one 
+
+36 
+ 
+having a coil radius of around 23 cm with 11-13 turns and another of 30 cm with 6 turns 
+were physically made and tested. The results from the larger coil with fewer turns 
+proved more promising in comparison. 
+Ultimately, identical inductor coils were made using a copper wire of diameter 
+1.626mm wound over Styrofoam. The coils are helical with 30 cm diameter and 6 turns 
+having mostly uniform pitch i.e. the gap between the loops and total length of 2.5cm. 
+Through continuous testing, the optimum resonant frequency for this project, managing 
+the trade-off between skin effect and quality factor, was decided to be around 1 MHz.  
+ 
+Figure 5-6: Transmitting and Receiving Coils 
+5.2.3 Receiver Circuit  
+The receiving circuit was designed and made in PCB. 
+
+
+37 
+ 
+ 
+Figure 5-7:  Receiver Circuit in PCB 
+  
+
+
+38 
+ 
+6. RESULTS AND ANALYSIS 
+6.1 Simulation Results 
+6.1.1 Power Amplifier with Series LC tank 
+9.9 V (max) of sinusoidal signal when supplied to the Class B power amplifier as shown 
+in Figure (5-1), with +VCC and -VEE being +9 and -9 volts and 4.7 Ohms as the load 
+resistance, following output graph of voltage and current against time was observed. 
+ 
+Figure 6-1: Output of Class-B Power Amplifier (LTSpice) 
+ 
+ 
+
+
+39 
+ 
+ 
+Figure 6-2: Output of Transmitting Circuit without Resonance (LTSpice) 
+Clearly, the output was diminished  which can be chalked up to the mismatching of 
+frequency of the supplied AC voltage and the theoretical resonant frequency of  the 
+series LC tank. The graph Figure (6-2) was observed at a supply frequency of 100 KHz 
+when the theoretical resonance of the series LC tank is about 1.028 MHz. 
+This follows that the resonance between the supply voltage and the LC tank would 
+further improve the output of the transmitter circuit. 
+
+
+40 
+ 
+ 
+Figure 6-3: Output of Transmitting Circuit at Resonance (LTSpice) 
+When the supply AC voltage of the same m agnitude and a frequency equali ng that of 
+the theoretical resonance of the series LC tank is passed with all other parameters 
+constant, incredible results were observed, with the voltage across the transmitter coil 
+being around 800V p -p and current flowing through it being 3A p -p. These results, 
+however, are from an ideally simulated version of the circuit and impossible to achieve 
+in real-world testing. At frequency in the MHz range, the skin effect, as explored in the 
+section (5.2.1), drastically limits the flow of current through the coil. Additionally, other 
+minor issues such as power supply losses (due to a less than ideal ripple factor and also 
+its internal resistance), switching losses of the transistors as well as the parasitic effects 
+in passive components also contribute in significantly lowering the power supplied by 
+the coil. 
+6.1.2 Miniature Full System 
+As explored in the section (5.1.3), the simulation of a full -scale replica of this project 
+proved impossible, therefore a miniaturized system, with values scaled down as needed, 
+was devised. Following are the results of said miniaturized system. 
+
+
+41 
+ 
+ 
+Figure 6-4: Variation of efficiency with frequency (ANSYS) 
+This graph shows the variation of a normalized power transfer parameter with 
+frequency. The curve exhibits a clear resonant behavior, peaking around 1 MHz, 
+indicating that the system operates most efficiently at this frequency. Before 1 MHz, 
+the transfer remains low, and after around 1.028 MHz, it gradually decreases, forming 
+a typical bandpass response. This suggests that the wireless power transfer system is 
+tuned for optimal performance within a narrow frequency range, making it crucial to 
+maintain operation close to this resonance.  
+1 0.5 1.5 2.0 
+
+42 
+ 
+ 
+Figure 6-5: Variation of coupling coefficient with separation (ANSYS) 
+The graph in Figure (6-5) illustrates the relationship between the coupling coefficient 
+(K) and the separation distance between coils. As expected, the coupling coefficient 
+decreases as the coils are moved apart. At a separation of approximately 35 mm, the 
+coupling coefficient is around 0.2, but as the distance increases to 100 mm, it drops to 
+about 0.025. This confirms the strong dependence of wireless power transfer efficiency 
+on the physical distance between the transmitter and receiver coils, highlighting the 
+importance of positioning for maximum energy transfer.  Obviously, the real -world 
+circuit operates in much larger distances, however valuable insight was gained by 
+seeing the interaction between the coils in this miniaturized circuit. 
+
+
+43 
+ 
+ 
+Figure 6-6: Inductance vs. Separation between Central Distance of Coil (ANSYS) 
+The third graph (Figure (6-6)), further supports this by showing how mutual inductance 
+decreases with distance, while the individual inductances of the transmitter and receiver 
+remain nearly constant at ~1 µH. As the separation increases, mutual inductance drops 
+significantly, reducing t he amount of linked magnetic flux and thereby lowering 
+transfer efficiency. This aligns with the trend observed in the coupling coefficient 
+graph, reinforcing the principle that wireless power transfer systems perform best when 
+the coils are close together. Additionally, it can  be extrapolated from Figure (6-6) that 
+the resonant frequency of a coil (or LC tank as a whole) is subject to change depending 
+on the distance variable. 
+ 
+ 
+
+
+44 
+ 
+6.2 Hardware Setup and Analysis 
+The inductance of the self -made helical coils resulted in 23.26 µH and 23.96 micro 
+Henry. Capacitor with capacitance of 1nF was added in series with the transmitting coil 
+and in parallel with the receiving coil to form respective LC tanks with theoretical 
+resonant frequency of slightly over 1MHz for both. However, on practical testing, the 
+coils achieved resonance at around 980 KHz although with the change in the distance 
+between the coils, the resonant frequency was seen to be changing as depicted in Figure 
+(6-7). 
+ 
+Figure 6-7: Variation of Practical Resonant Frequency with Distance between Coils 
+6.2.1 Power Amplifier Output 
+As can be seen in the oscilloscope screen, an output voltage consistent with the 
+simulated results was obtained using the power amplifier as well. The change in load 
+resistance obviously changes these values, however through some testing, a resistance 
+of 4.7 ohms was finalized. 
+ 
+892.9
+943
+986
+1000
+986
+1013.6
+980
+998
+988 985
+880
+900
+920
+940
+960
+980
+1000
+1020
+0 10 20 30 40 50 60
+Frequency (Khz)
+Distance (cm)
+
+45 
+ 
+ 
+Figure 6-8: Output of Class-B Amplifier 
+6.2.2 Variation in Maximum Received AC Voltage with Distance 
+As mentioned earlier, the change in resonant frequency with respect to distance between 
+the coils also affects the received voltage which is maximum at its particular resonant 
+frequency. The frequency supplied by the signal generator was tuned at each distance 
+to get the maximum received voltage and this frequency for each distance wa s 
+considered to be the practical resonant frequency at that distance. A significant 
+difference was seen between the voltages at theoretical and practical resonant 
+frequencies as depicted in Figure (6-9). 
+
+
+46 
+ 
+ 
+Figure 6-9: Variation in Maximum Received AC Voltage with Distance 
+ 
+Furthermore, the following chart shows the received voltage at different practical 
+resonant frequencies at different distances. 
+ 
+Figure 6-10: Received Voltage at Different Distances and Frequencies 
+11.3
+14.9
+18.9
+14.1
+6.5
+4.1
+2 1.39 1.06 0.8
+17.6 17.5
+20.7
+14.6
+9.13
+5.4
+4.03 1.9 1.88
+1.73
+0
+5
+10
+15
+20
+25
+0 10 20 30 40 50 60
+Voltage (V)
+Distance (cm)
+Voltage at theoretical resonance Voltage at practical resonance
+
+
+47 
+ 
+6.2.3 Voltage Behavior in Magnetic Resonance Coupling  
+The received AC voltage was rectified using a full-bridge rectifier made from standard 
+diodes to obtain a DC voltage. Keeping all other variables constant, around 1.4 -1.5V 
+was expected to be reduced (considering voltage drop at diodes) from ac to dc voltage, 
+however as shown by the graph below, this drop was not as uniform as expected, 
+courtesy of the issues such as transmission frequency mismatch and imperfect 
+measurement of distance in subsequent observations.  Voltage Behavior in Magnetic 
+Resonance Coupling 
+ 
+Figure 6-11: Comparison between the AC and DC Voltage in Magnetic Resonance 
+Coupling 
+6.2.4 Variation in Received Voltage with Coil Orientation 
+The magnetic coupling between the helical transmitter and receiver coils is maximum 
+when they are perfectly aligned and facing each other i.e., there is an angle of zero 
+degrees between their centres. Keeping the distance between the coils constant at 
+around 20 cm and varying the angle between the coils, decrease in the DC voltage 
+across the receiver was observed as the angle between them grew larger, which was 
+expected. 
+17.6
+17.5
+20.7
+14.6
+9.13 5.4
+4.03 1.9 1.88 1.73
+9.06 9.06 9.63 9.22
+7.88
+4.92
+1.57 0.88 0.51 0.10
+5
+10
+15
+20
+25
+5 10 15 20 25 30 35 40 45 50
+Voltage (V)
+Distance (cm)
+AC Voltage DC Voltage
+
+48 
+ 
+ 
+Figure 6-12: Variation in Received Voltage with Coil Orientation 
+6.2.5 Power and Efficiency with Distance 
+An input RMS voltage of 7V with a current of around 150mA and total DC voltage of 
+18V with 0.11A of current, i.e., the total power of around 3W is passed to the system 
+of power amplifier and series LC tank. Knowing this and by observing the rectified 
+output DC power in the receiver circuit (plotted in Figure (6 -13)), the end -to-end 
+efficiency of the system was calculated for each distance and depicted in Figure (6-14). 
+3.9
+6.99
+9.01 9.41 9.13
+7.51
+4.45
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+-60 -30 -15 0 15 30 60
+Volatge (V)
+Angle between transmitter and receiver coils (deg)
+
+49 
+ 
+ 
+Figure 6-13: Variation of Output DC Power with Distance 
+ 
+Figure 6-14: Variation of Output Efficiency with Distance 
+516.42
+570.78
+240.75
+138.3
+78.8
+19.680
+100
+200
+300
+400
+500
+600
+0 5 10 15 20 25 30 35
+Power (mW)
+Distance (cm)
+17.2
+19.01
+8.02
+4.61
+2.62
+0.660
+2
+4
+6
+8
+10
+12
+14
+16
+18
+20
+0 5 10 15 20 25 30 35
+Efficiency (%)
+Distance (cm)
+
+50 
+ 
+6.2.6 Comparison between MRC and Inductive Coupling 
+As stated in section (4-3), magnetic resonance coupling utilizes tuned resonant circuits 
+to achieve significantly better efficiency at larger distances compared to s tandard 
+inductive coupling. The Figure (6-15) shows the graph of voltage transfer vs. distance 
+between the coils demonstrates the comparatively improved efficiency of magnetic 
+resonant coupling. 
+ 
+Figure 6-15: Comparison between MRC and Inductive Coupling 
+ 
+ 
+  
+17.6
+17.5
+20.7
+14.6
+9.13
+5.4
+1.8 1.24 0.76 0.48 0.33 0.22
+0
+5
+10
+15
+20
+25
+5 10 15 20 25 30
+Voltage (V)
+Distance (cm)
+MRC Voltage Inductive Volatge
+
+51 
+ 
+7. FUTURE ENHANCEMENT 
+No project is ever fully complete. There is always room for enhancements. One of the 
+objectives of every research-based project is to encourage the scientific community to 
+conduct further studies and experiment on the working principle of the project and 
+either verify the findings or potentially come to different conclusions. In any case, 
+following are the likely future enhancements that can be implemented in this project. 
+7.1 Integration of a High Frequency Oscillator 
+The project, in its current state, uses the services of a signal generator to generate a high 
+frequency sinusoidal signal  i.e., the transmitter circuit is pretty much incapable of 
+functioning without a bulky and expensive signal generator supplying input AC voltage 
+which makes the project all but dead from a market perspective. There is, however, a 
+fix for this, which is the use of a high frequency oscillator such as the Colpitts oscillator 
+as it is ideal for generating sinusoidal signals with frequency at the MHz range. 
+Although the hardware implementation of said oscillator proved unattainable by the 
+time the project was completed, a theoretically functional circuit has been added in the 
+Appendix section. 
+7.2 Size of the Receiving Coil 
+Decreasing the size of the receiving coil may have drawbacks like the decrease in range 
+of power transfer, however, a compromise can be found between the size of coil and 
+distance of power transfer in order to make the project more user-friendly. 
+7.3 Range and Efficiency of Power Transfer 
+The range of power transfer increases with the increase in magnetic field generated by 
+the coil. The magnetic field can be increased by increasing coil diameter. Moreover, 
+the biggest hurdle for the efficiency of a MRC -based WPT system is the trade -off 
+between high frequency operation and loss due to skin effect. The use of a particular 
+type of multi-strand wire called Litz wire, specifically designed to combat skin effect, 
+can enable efficient transmission at tens of MHz ultimately improving the efficiency  
+while also increasing current flow through the coil which also increases the magnetic 
+
+52 
+ 
+field. Alternatively, more complex and expensive approaches include the use of multi-
+stage resonators and/or metamaterials. 
+
+53 
+ 
+8. CONCLUSION 
+The one and only objective “To develop a truly wireless charging system that eliminates 
+interconnecting cords, enabling seamless charging through the air” has been achieved, 
+more or less, however currently, the size of the receiving coil and the lack of am ple 
+supplied power makes it rather impractical for regular use. As a proof of concept, 
+implemented with low cost and locally available components, the results indicate that 
+magnetic resonance coupling can be a viable solution for future wireless power 
+applications, paving the way for advancements in  charging of consumer electronics, 
+medical devices, and electric vehicles. 
+The project serves as a valuable learning experience, enhancing the understanding of 
+both theoretical and practical aspects of resonant circuits capable of contactless power 
+transfer. Anyone embarking on a project like this is sure to develop a combination of 
+skills in research and hardware implementation along with on-the-spot problem solving 
+and the project itself is a step tow ards achieving the long -awaited dream of truly 
+wireless charging.  
+
+54 
+ 
+9. APPENDICES 
+Appendix A: Project Schedule 
+Table 9-1: Gantt Chart 
+ 
+  
+Mar
+W3 W4 W1 W2 W3 W4 W1 W2 W3 W4 W1 W2 W3 W4 W1
+Research
+Implementation
+Real World Testing
+Documentation
+Final Submission
+Process
+Nov Dec Jan Feb
+
+55 
+ 
+Appendix B: Project Budget 
+Table 9-2: Cost Analysis 
+Resource Rate (Rs.) Quantity Total Price (Rs.) 
+Laminated Copper Wire 1700  1700 
+Breadboard 150 2 300 
+Matrix Board 160 4 640 
+5V Relay 55 1 55 
+Connecting Leads  100 5 500 
+Voltage Regulator (LM7805) 35 3 105 
+PCB Board 450  450 
+Miscellaneous (Resistors, 
+Capacitors, Inductors, Diodes) 1000  1000 
+Rechargeable Li-ion Battery  150 1 150 
+LED 15 4 60 
+Transistors (BC547, BC557, 
+TIP41C, TIP42C) 500  500 
+Heat sinks 40 5 200 
+Grand Total 5660 
+ 
+  
+
+56 
+ 
+Appendix C: PCB Schematic of Class B Amplifier 
+ 
+ 
+Figure 9-1: PCB Top View of AB Amplifier 
+ 
+Figure 9-2: PCB Traces of AB Amplifier 
+
+
+57 
+ 
+Appendix D: PCB Schematic of Receiver Circuit 
+ 
+Figure 9-3: PCB Top View of Receiving Circuit  
+ 
+ 
+Figure 9-4: PCB Traces of Receiving Circuit 
+
+
+58 
+ 
+Appendix E: Circuit Diagram of Colpitts Oscillator 
+ 
+ 
+Figure 9-5: Colpitts Oscillator 
+  
+
+
+59 
+ 
+Appendix F: Summary of Plagiarism Report 
+ 
+  
+14% Overall Similarity
+The combined total of all matches, including overlapping sources, for each database.
+Filtered from  the Report
+Bibliography
+Quoted Text
+Cited Text
+Small Matches (less than 8 words)
+Methods and Materials
+Match Groups
+121Not Cited or Quoted 14%
+Matches with neither in-text citation nor quotation marks
+0 Missing Quotations 0%
+Matches that are still very similar to source material
+0 Missing Citation 0%
+Matches that have quotation marks, but no in-text citation
+0 Cited and Quoted 0%
+Matches with in-text citation present, but no quotation marks
+Top Sources
+12%
+ Internet sources
+8%
+ Publications
+0%
+ Submitted works (Student Papers)
+Integrity Flags
+0 Integrity Flags for Review
+No suspicious text manipulations found.
+Our system's algorithms look deeply at a document for any inconsistencies that 
+would set it apart from a normal submission. If we notice something strange, we flag 
+it for you to review.
+A Flag is not necessarily an indicator of a problem. However, we'd recommend you 
+focus your attention there for further review.
+Page 2 of 86 - Integrity Overview Submission ID trn:oid:::3117:458357830
+Page 2 of 86 - Integrity Overview Submission ID trn:oid:::3117:458357830
+
+60 
+ 
+ 
+
+
+61 
+ 
+ 
+
+
+62 
+ 
+ 
+
+
+63 
+ 
+ 
+
+
+64 
+ 
+ 
+
+
+65 
+ 
+ 
+
+
+66 
+ 
+ 
+ 
+ 
+ 
+
+
+67 
+ 
+Appendix G: Student and Supervisor Consultation Form 
+ 
+  
+
+
+68 
+ 
+10. References 
+[1] N. Tesla, “Apparatus for transmitting electrical energy” U.S. Patent 1,119,732, Dec. 
+1, 1914. 
+[2] J. Garnica, R. A. Chinga, and J. Lin, “Wireless power transmission: From far field 
+to near field,” Proceedings of the IEEE, vol. 101, no. 6, pp. 1321–1331, Jun. 2013, doi: 
+https://doi.org/10.1109/jproc.2013.2251411. 
+[3] S. Singh, “A research paper on wireless charging,” JETIR, vol. 6, no. 5, pp. 50–55, 
+May 2019. 
+[4] X. Lu, P. Wang, D. Niyato, D. I. Kim, and Z. Han, “Wireless charging technologies: 
+Fundamentals, standards, and network applications,” IEEE Communications Surveys & 
+Tutorials, vol. 18, no. 2, pp. 1413 –1452, Nov. 2015, doi: 
+https://doi.org/10.1109/comst.2015.2499783. 
+[5] M. Sharma, M. Solanki, and V. Dave, “Air charging technology,” Dogo Rangsang 
+Research Journal, vol. 13, no. 6, pp. 45–52, Jun. 2023. 
+[6] S. A. Q. Mohammed and J. -W. Jung, “A comprehensive state-of-the-art review of 
+wired/wireless charging technologies for battery electric vehicles: 
+Classification/common topologies/future research issues,” IEEE Access , vol. 9, pp. 
+19572–19585, 2021, doi: https://doi.org/10.1109/access.2021.3055027. 
+[7] Xiaomi, “Xiaomi Global Home,” Xiaomi, 2024. [Online]. Available: 
+https://www.mi.com/global/discover/article?id=1653. [Accessed: Dec. 7, 2024]. 
+[8] M. Z. Aslam, Y. Corre, and Y. Lostanlen, “Effect of human crowd obstruction on 
+the performance of an urban small-cell millimeter-wave access network,” in Proc. 2017 
+IEEE 86th Vehicular Technology Conf. (VTC -Fall), Toronto, ON, Canada, 2017, pp. 
+1–5, doi: 10.1109/VTCFall.2017.8288371. 
+
+69 
+ 
+[9] Federal Communications Commission, “FCC Rules and Regulations Part 15 
+Section 247 (15.247),” in “Operation within the bands 902928 MHz, 24002483.5 MHz, 
+and 57255850 MHz,” Tech. Rep., 2014. 
+[10] IEEE Standard for Safety Levels with Respect to Human Exposure to Radio 
+Frequency Electromagnetic Fields, 3 kHz to 300 GHz, IEEE C95.1 -2005, pp. 27, Oct. 
+2005. 
+[11] H. Basaeri, D. B. Christensen, and S. Roundy, “A review of acoustic power transfer 
+for bio-medical implants,” Smart Materials and Structures, vol. 25, no. 12, p. 123001, 
+Nov. 2016, doi: https://doi.org/10.1088/0964-1726/25/12/123001. 
+[12] Q. Ouyang, G. Xu, K. Liu, and Z. Wang, “Wireless battery charging control for 
+electric vehicles: A user -involved approach,” IET Power Electronics , Jun. 2019, doi: 
+https://doi.org/10.1049/iet-pel.2018.6332. 
+[13] B. Johns, “An introduction to the Wireless Power Consortium standard and TI's 
+compliant solutions,” Texas Instruments Incorporated, Power Management, 2011. 
+[14] M. Al-Saadi, L. Al-Bahrani, M. Al -Qaisi, S. Al -Chlaihawi, and A. Crăciunescu, 
+“Capacitive power transfer for wireless battery charging,” Electrotehnica, Electronica, 
+Automatica (EEA), vol. 66, no. 4, pp. 40–51, 2018. 
+[15] S. Y. Hui, “Planar wireless charging technology for portable electronic products 
+and Qi,” Proceedings of the IEEE , vol. 101, no. 6, pp. 1290 –1301, Jun. 2013, doi: 
+https://doi.org/10.1109/jproc.2013.2246531. 
+[16] F. Lu, H. Zhang, and C. Mi, “A review on the recent development of capacitive 
+wireless power transfer technology,” Energies, vol. 10, no. 11, p. 1752, Nov. 2017, doi: 
+https://doi.org/10.3390/en10111752. 
+[17] A. Kurs, A. Karalis , R. Moffatt, J. D. Joannopoulos, P. Fisher, and M. Soljacic, 
+“Wireless power transfer via strongly coupled magnetic resonances,” Science, vol. 317, 
+no. 5834, pp. 83–86, Jul. 2007, doi: https://doi.org/10.1126/science.1143254. 
+
+70 
+ 
+[18] M. Dionigi, A. Costanzo, F. Mastri, and M. Mongiardo, “Magnetic resonant 
+wireless power transfer,” in Magnetic Resonant Wireless Power Transfer , River 
+Publishers eBooks, 2022, ch. 5, pp. 157–197, doi: 10.1201/9781003340065-5. 
+[19] D.Wang et al. , “Modern Advances in Magnetic Materials of Wireless Power 
+Transfer Systems: A Review and New Perspectives,”  Nanomaterials, vol. 12, no. 20, 
+p. 3662, Jan. 2022, doi: https://doi.org/10.3390/nano12203662. 
+[20] Y. Liu and Y. X. Zhang, "Design and analysis of magnetic coupling resonant 
+wireless power transfer system with Class -E inverter,"  2017 2nd International 
+Conference on Power and Renewable Energy (ICPRE), Chengdu, China, 2017, pp. 11-
+14, doi: 10.1109/ICPRE.2017.8390491. 
+[21] J. Chen, Z. Hu, S. Wang, and Y. Cheng, "Investigation of Wireless Power Transfer 
+for Smart Grid On-line Monitoring Devices under HV Condition," Procedia Computer 
+Science, vol. 83, pp. 1307-1312, 2016.  
+[22] S. Kuka, K. Ni, and M. Alkahtani, "A Review of Methods and Challenges for 
+Improvement in Efficiency and Distance for Wireless Power Transfer Applications," 
+Power Electronics and Drives, vol. 5, no. 40, pp. 1–25, 2020. 
+[23] A. Pashaei, E. Aydin, M. A. Özdemir, Y. Kösesoy, and M. T. Aydemir, "A novel 
+hybrid coil design and implementation for wireless power transfer systems," Science 
+and Technology for Energy Transition, vol. 79, pp. 1–9, 2024 
+[24] I. Khan, M. A. Yar, M. R. Khan, F. Khan, and W. T. Khan, “Bench top wireless 
+power transmission using magnetic resonance for multiple devices,” 2017 Progress in 
+Electromagnetics Research Symposium - Fall (PIERS - FALL), pp. 3092 –3099, Nov. 
+2017, doi: https://doi.org/10.1109/piers-fall.2017.8293665. 
+[25] S. Errede,  A Brief History of The Development of Classical Electrodynamics , 
+UIUC Physics 435, Fall Semester 2007, Loomis Laboratory of Physics, Univ. of Illinois 
+at Urbana-Champaign. 
+
+71 
+ 
+[26] K. Mizuno, N. Shinohara, and Junji Miyakoshi, “In Vitro Evaluation of Genotoxic 
+Effects under Magnetic Resonant Coupling Wireless Power Transfer,”  International 
+Journal of Environmental Research and Public Health, vol. 12, no. 4, pp. 3853–3863, 
+Apr. 2015, doi: https://doi.org/10.3390/ijerph120403853. 
